@@ -1,0 +1,8 @@
+.DS_Store
+/dist/
+/bin/
+
+# Fyne-packaged artifacts produced in repo root by `fyne package`
+/gorps.app/
+/gorps.exe
+/gorps.tar.xz
